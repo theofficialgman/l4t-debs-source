@@ -11198,6 +11198,7 @@
 0xff6af121	nf_ct_l3proto_pernet_unregister	vmlinux	EXPORT_SYMBOL_GPL
 0x410c28aa	snd_pcm_lib_write	vmlinux	EXPORT_SYMBOL
 0xd654c267	inode_set_flags	vmlinux	EXPORT_SYMBOL
+0x12efd69c	kernel_read_file_from_path_initns	vmlinux	EXPORT_SYMBOL_GPL
 0x3c617b0f	devres_get	vmlinux	EXPORT_SYMBOL_GPL
 0x6d29e614	devres_add	vmlinux	EXPORT_SYMBOL_GPL
 0x7d2cd5e4	serial8250_set_defaults	vmlinux	EXPORT_SYMBOL_GPL

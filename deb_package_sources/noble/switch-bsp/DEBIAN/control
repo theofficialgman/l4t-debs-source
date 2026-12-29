@@ -1,5 +1,5 @@
 Package: switch-bsp
-Version: 5.1.2-35+24.04
+Version: 5.1.2-36+24.04
 Architecture: all
 Maintainer: theofficialgman <dofficialgman@gmail.com>
 Pre-Depends: nvidia-bsp-32-3 | nvidia-bsp-32-7 | nvidia-bsp-36-5
