@@ -17,3 +17,7 @@ Pin-Priority: -1
 Package: nvidia-l4t-*
 Pin: version 32.7.*
 Pin-Priority: -1
+
+Package: nvidia-l4t-*
+Pin: version 36.*
+Pin-Priority: -1

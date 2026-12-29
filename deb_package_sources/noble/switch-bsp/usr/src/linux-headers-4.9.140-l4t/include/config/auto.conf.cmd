@@ -1,12 +1,12 @@
 deps_config := \
-	/home/garrett/l4t-kernel-build-scripts/kernel/nvidia/arch/arm64/Kconfig \
+	/tmp/claude-1000/s/991230732230/scratchpad/kbt/run/kernel/nvidia/arch/arm64/Kconfig \
 	lib/fonts/Kconfig \
 	lib/xz/Kconfig \
 	lib/Kconfig \
 	arch/arm64/crypto/Kconfig \
 	certs/Kconfig \
 	crypto/asymmetric_keys/Kconfig \
-	/home/garrett/l4t-kernel-build-scripts/kernel/nvidia/drivers/crypto/Kconfig \
+	/tmp/claude-1000/s/991230732230/scratchpad/kbt/run/kernel/nvidia/drivers/crypto/Kconfig \
 	drivers/crypto/chelsio/Kconfig \
 	drivers/crypto/vmx/Kconfig \
 	drivers/crypto/qat/Kconfig \
@@ -17,8 +17,8 @@ deps_config := \
 	drivers/crypto/Kconfig \
 	crypto/async_tx/Kconfig \
 	crypto/Kconfig \
-	/home/garrett/l4t-kernel-build-scripts/kernel/nvidia/security/tlk_driver/Kconfig \
-	/home/garrett/l4t-kernel-build-scripts/kernel/nvidia/security/Kconfig \
+	/tmp/claude-1000/s/991230732230/scratchpad/kbt/run/kernel/nvidia/security/tlk_driver/Kconfig \
+	/tmp/claude-1000/s/991230732230/scratchpad/kbt/run/kernel/nvidia/security/Kconfig \
 	security/integrity/evm/Kconfig \
 	security/integrity/ima/Kconfig \
 	security/integrity/Kconfig \
@@ -119,22 +119,22 @@ deps_config := \
 	drivers/acpi/apei/Kconfig \
 	drivers/acpi/nfit/Kconfig \
 	drivers/acpi/Kconfig \
-	/home/garrett/l4t-kernel-build-scripts/kernel/nvidia/drivers/firmware/tegra/Kconfig \
-	/home/garrett/l4t-kernel-build-scripts/kernel/nvidia/drivers/firmware/Kconfig \
+	/tmp/claude-1000/s/991230732230/scratchpad/kbt/run/kernel/nvidia/drivers/firmware/tegra/Kconfig \
+	/tmp/claude-1000/s/991230732230/scratchpad/kbt/run/kernel/nvidia/drivers/firmware/Kconfig \
 	drivers/firmware/meson/Kconfig \
 	drivers/firmware/efi/Kconfig \
 	drivers/firmware/google/Kconfig \
 	drivers/firmware/broadcom/Kconfig \
 	drivers/firmware/Kconfig \
-	/home/garrett/l4t-kernel-build-scripts/kernel/nvgpu/drivers/gpu/nvgpu/Kconfig \
-	/home/garrett/l4t-kernel-build-scripts/kernel/nvgpu/drivers/Kconfig \
-	/home/garrett/l4t-kernel-build-scripts/kernel/nvidia/drivers/virt/tegra/Kconfig \
-	/home/garrett/l4t-kernel-build-scripts/kernel/nvidia/drivers/trusty/Kconfig \
-	/home/garrett/l4t-kernel-build-scripts/kernel/nvidia/drivers/nvpps/Kconfig \
-	/home/garrett/l4t-kernel-build-scripts/kernel/nvidia/drivers/nvlink/Kconfig \
-	/home/garrett/l4t-kernel-build-scripts/kernel/nvidia/drivers/nvpmodel/Kconfig \
-	/home/garrett/l4t-kernel-build-scripts/kernel/nvidia/drivers/misc/tegra186-ahc/Kconfig \
-	/home/garrett/l4t-kernel-build-scripts/kernel/nvidia/drivers/Kconfig \
+	/tmp/claude-1000/s/991230732230/scratchpad/kbt/run/kernel/nvgpu/drivers/gpu/nvgpu/Kconfig \
+	/tmp/claude-1000/s/991230732230/scratchpad/kbt/run/kernel/nvgpu/drivers/Kconfig \
+	/tmp/claude-1000/s/991230732230/scratchpad/kbt/run/kernel/nvidia/drivers/virt/tegra/Kconfig \
+	/tmp/claude-1000/s/991230732230/scratchpad/kbt/run/kernel/nvidia/drivers/trusty/Kconfig \
+	/tmp/claude-1000/s/991230732230/scratchpad/kbt/run/kernel/nvidia/drivers/nvpps/Kconfig \
+	/tmp/claude-1000/s/991230732230/scratchpad/kbt/run/kernel/nvidia/drivers/nvlink/Kconfig \
+	/tmp/claude-1000/s/991230732230/scratchpad/kbt/run/kernel/nvidia/drivers/nvpmodel/Kconfig \
+	/tmp/claude-1000/s/991230732230/scratchpad/kbt/run/kernel/nvidia/drivers/misc/tegra186-ahc/Kconfig \
+	/tmp/claude-1000/s/991230732230/scratchpad/kbt/run/kernel/nvidia/drivers/Kconfig \
 	drivers/tee/optee/Kconfig \
 	drivers/tee/Kconfig \
 	drivers/fpga/Kconfig \
@@ -145,13 +145,13 @@ deps_config := \
 	drivers/nvdimm/Kconfig \
 	drivers/android/Kconfig \
 	drivers/thunderbolt/Kconfig \
-	/home/garrett/l4t-kernel-build-scripts/kernel/nvidia/drivers/ras/Kconfig \
+	/tmp/claude-1000/s/991230732230/scratchpad/kbt/run/kernel/nvidia/drivers/ras/Kconfig \
 	arch/x86/ras/Kconfig \
 	drivers/ras/Kconfig \
 	drivers/perf/Kconfig \
 	drivers/mcb/Kconfig \
 	drivers/powercap/Kconfig \
-	/home/garrett/l4t-kernel-build-scripts/kernel/nvidia/drivers/phy/tegra/Kconfig \
+	/tmp/claude-1000/s/991230732230/scratchpad/kbt/run/kernel/nvidia/drivers/phy/tegra/Kconfig \
 	drivers/phy/tegra/Kconfig \
 	drivers/phy/Kconfig \
 	drivers/fmc/Kconfig \
@@ -172,24 +172,24 @@ deps_config := \
 	drivers/ntb/hw/amd/Kconfig \
 	drivers/ntb/hw/Kconfig \
 	drivers/ntb/Kconfig \
-	/home/garrett/l4t-kernel-build-scripts/kernel/nvidia/drivers/iio/generic/Kconfig \
-	/home/garrett/l4t-kernel-build-scripts/kernel/nvidia/drivers/iio/Kconfig \
+	/tmp/claude-1000/s/991230732230/scratchpad/kbt/run/kernel/nvidia/drivers/iio/generic/Kconfig \
+	/tmp/claude-1000/s/991230732230/scratchpad/kbt/run/kernel/nvidia/drivers/iio/Kconfig \
 	drivers/iio/temperature/Kconfig \
-	/home/garrett/l4t-kernel-build-scripts/kernel/nvidia/drivers/iio/proximity/Kconfig \
+	/tmp/claude-1000/s/991230732230/scratchpad/kbt/run/kernel/nvidia/drivers/iio/proximity/Kconfig \
 	drivers/iio/proximity/Kconfig \
-	/home/garrett/l4t-kernel-build-scripts/kernel/nvidia/drivers/iio/pressure/Kconfig \
+	/tmp/claude-1000/s/991230732230/scratchpad/kbt/run/kernel/nvidia/drivers/iio/pressure/Kconfig \
 	drivers/iio/pressure/Kconfig \
 	drivers/iio/potentiometer/Kconfig \
 	drivers/iio/trigger/Kconfig \
 	drivers/iio/orientation/Kconfig \
-	/home/garrett/l4t-kernel-build-scripts/kernel/nvidia/drivers/iio/magnetometer/Kconfig \
+	/tmp/claude-1000/s/991230732230/scratchpad/kbt/run/kernel/nvidia/drivers/iio/magnetometer/Kconfig \
 	drivers/iio/magnetometer/Kconfig \
-	/home/garrett/l4t-kernel-build-scripts/kernel/nvidia/drivers/iio/light/Kconfig \
+	/tmp/claude-1000/s/991230732230/scratchpad/kbt/run/kernel/nvidia/drivers/iio/light/Kconfig \
 	drivers/iio/light/Kconfig \
-	/home/garrett/l4t-kernel-build-scripts/kernel/nvidia/drivers/iio/imu/tsfw_icm20628/Kconfig \
-	/home/garrett/l4t-kernel-build-scripts/kernel/nvidia/drivers/iio/imu/nvs_bmi/Kconfig \
-	/home/garrett/l4t-kernel-build-scripts/kernel/nvidia/drivers/iio/imu/nvi_mpu/Kconfig \
-	/home/garrett/l4t-kernel-build-scripts/kernel/nvidia/drivers/iio/imu/Kconfig \
+	/tmp/claude-1000/s/991230732230/scratchpad/kbt/run/kernel/nvidia/drivers/iio/imu/tsfw_icm20628/Kconfig \
+	/tmp/claude-1000/s/991230732230/scratchpad/kbt/run/kernel/nvidia/drivers/iio/imu/nvs_bmi/Kconfig \
+	/tmp/claude-1000/s/991230732230/scratchpad/kbt/run/kernel/nvidia/drivers/iio/imu/nvi_mpu/Kconfig \
+	/tmp/claude-1000/s/991230732230/scratchpad/kbt/run/kernel/nvidia/drivers/iio/imu/Kconfig \
 	drivers/iio/imu/inv_icm42607x/Kconfig \
 	drivers/iio/imu/st_lsm6dsx/Kconfig \
 	drivers/iio/imu/inv_mpu6050/Kconfig \
@@ -198,7 +198,7 @@ deps_config := \
 	drivers/iio/imu/Kconfig \
 	drivers/iio/humidity/Kconfig \
 	drivers/iio/health/Kconfig \
-	/home/garrett/l4t-kernel-build-scripts/kernel/nvidia/drivers/iio/gyro/Kconfig \
+	/tmp/claude-1000/s/991230732230/scratchpad/kbt/run/kernel/nvidia/drivers/iio/gyro/Kconfig \
 	drivers/iio/gyro/Kconfig \
 	drivers/iio/frequency/Kconfig \
 	drivers/iio/dummy/Kconfig \
@@ -211,22 +211,22 @@ deps_config := \
 	drivers/iio/chemical/Kconfig \
 	drivers/iio/amplifiers/Kconfig \
 	drivers/iio/adc/Kconfig \
-	/home/garrett/l4t-kernel-build-scripts/kernel/nvidia/drivers/iio/accel/Kconfig \
+	/tmp/claude-1000/s/991230732230/scratchpad/kbt/run/kernel/nvidia/drivers/iio/accel/Kconfig \
 	drivers/iio/accel/Kconfig \
 	drivers/iio/buffer/Kconfig \
 	drivers/iio/Kconfig \
 	drivers/memory/tegra/Kconfig \
 	drivers/memory/samsung/Kconfig \
 	drivers/memory/Kconfig \
-	/home/garrett/l4t-kernel-build-scripts/kernel/nvidia/drivers/extcon/Kconfig \
+	/tmp/claude-1000/s/991230732230/scratchpad/kbt/run/kernel/nvidia/drivers/extcon/Kconfig \
 	drivers/extcon/Kconfig \
-	/home/garrett/l4t-kernel-build-scripts/kernel/nvidia/drivers/devfreq/Kconfig \
+	/tmp/claude-1000/s/991230732230/scratchpad/kbt/run/kernel/nvidia/drivers/devfreq/Kconfig \
 	drivers/devfreq/event/Kconfig \
 	drivers/devfreq/Kconfig \
 	drivers/soc/versatile/Kconfig \
 	drivers/soc/ux500/Kconfig \
 	drivers/soc/ti/Kconfig \
-	/home/garrett/l4t-kernel-build-scripts/kernel/nvidia/drivers/soc/tegra/Kconfig \
+	/tmp/claude-1000/s/991230732230/scratchpad/kbt/run/kernel/nvidia/drivers/soc/tegra/Kconfig \
 	drivers/soc/tegra/Kconfig \
 	drivers/soc/sunxi/Kconfig \
 	drivers/soc/samsung/Kconfig \
@@ -239,10 +239,10 @@ deps_config := \
 	drivers/soc/Kconfig \
 	drivers/rpmsg/Kconfig \
 	drivers/remoteproc/Kconfig \
-	/home/garrett/l4t-kernel-build-scripts/kernel/nvidia/drivers/iommu/Kconfig \
+	/tmp/claude-1000/s/991230732230/scratchpad/kbt/run/kernel/nvidia/drivers/iommu/Kconfig \
 	drivers/iommu/Kconfig \
 	drivers/mailbox/Kconfig \
-	/home/garrett/l4t-kernel-build-scripts/kernel/nvidia/drivers/clocksource/Kconfig \
+	/tmp/claude-1000/s/991230732230/scratchpad/kbt/run/kernel/nvidia/drivers/clocksource/Kconfig \
 	drivers/clocksource/Kconfig \
 	drivers/hwspinlock/Kconfig \
 	drivers/clk/uniphier/Kconfig \
@@ -259,16 +259,16 @@ deps_config := \
 	drivers/clk/bcm/Kconfig \
 	drivers/clk/versatile/Kconfig \
 	drivers/clk/Kconfig \
-	/home/garrett/l4t-kernel-build-scripts/kernel/nvidia/drivers/platform/tegra/nvadsp/Kconfig \
-	/home/garrett/l4t-kernel-build-scripts/kernel/nvidia/drivers/platform/tegra/Kconfig \
+	/tmp/claude-1000/s/991230732230/scratchpad/kbt/run/kernel/nvidia/drivers/platform/tegra/nvadsp/Kconfig \
+	/tmp/claude-1000/s/991230732230/scratchpad/kbt/run/kernel/nvidia/drivers/platform/tegra/Kconfig \
 	drivers/platform/tegra/Kconfig \
 	drivers/platform/chrome/Kconfig \
 	drivers/platform/goldfish/Kconfig \
 	drivers/platform/mips/Kconfig \
 	drivers/platform/x86/Kconfig \
 	drivers/platform/Kconfig \
-	/home/garrett/l4t-kernel-build-scripts/kernel/nvidia/drivers/staging/ozwpan/Kconfig \
-	/home/garrett/l4t-kernel-build-scripts/kernel/nvidia/drivers/staging/Kconfig \
+	/tmp/claude-1000/s/991230732230/scratchpad/kbt/run/kernel/nvidia/drivers/staging/ozwpan/Kconfig \
+	/tmp/claude-1000/s/991230732230/scratchpad/kbt/run/kernel/nvidia/drivers/staging/Kconfig \
 	drivers/staging/stepper/Kconfig \
 	drivers/staging/vc04_services/Kconfig \
 	drivers/staging/greybus/Kconfig \
@@ -329,7 +329,7 @@ deps_config := \
 	drivers/staging/sm750fb/Kconfig \
 	drivers/staging/iio/trigger/Kconfig \
 	drivers/staging/iio/resolver/Kconfig \
-	/home/garrett/l4t-kernel-build-scripts/kernel/nvidia/drivers/staging/iio/meter/Kconfig \
+	/tmp/claude-1000/s/991230732230/scratchpad/kbt/run/kernel/nvidia/drivers/staging/iio/meter/Kconfig \
 	drivers/staging/iio/meter/Kconfig \
 	drivers/staging/iio/light/Kconfig \
 	drivers/staging/iio/impedance-analyzer/Kconfig \
@@ -369,7 +369,7 @@ deps_config := \
 	drivers/auxdisplay/Kconfig \
 	drivers/dca/Kconfig \
 	drivers/dma-buf/Kconfig \
-	/home/garrett/l4t-kernel-build-scripts/kernel/nvidia/drivers/dma/Kconfig \
+	/tmp/claude-1000/s/991230732230/scratchpad/kbt/run/kernel/nvidia/drivers/dma/Kconfig \
 	drivers/dma/sh/Kconfig \
 	drivers/dma/hsu/Kconfig \
 	drivers/dma/dw/Kconfig \
@@ -401,7 +401,7 @@ deps_config := \
 	drivers/infiniband/Kconfig \
 	drivers/accessibility/Kconfig \
 	drivers/switch/Kconfig \
-	/home/garrett/l4t-kernel-build-scripts/kernel/nvidia/drivers/leds/Kconfig \
+	/tmp/claude-1000/s/991230732230/scratchpad/kbt/run/kernel/nvidia/drivers/leds/Kconfig \
 	drivers/leds/trigger/Kconfig \
 	drivers/leds/Kconfig \
 	drivers/memstick/host/Kconfig \
@@ -438,15 +438,15 @@ deps_config := \
 	drivers/usb/mon/Kconfig \
 	drivers/usb/core/Kconfig \
 	drivers/usb/Kconfig \
-	/home/garrett/l4t-kernel-build-scripts/kernel/nvidia/drivers/hid/Kconfig \
+	/tmp/claude-1000/s/991230732230/scratchpad/kbt/run/kernel/nvidia/drivers/hid/Kconfig \
 	drivers/hid/intel-ish-hid/Kconfig \
 	drivers/hid/i2c-hid/Kconfig \
 	drivers/hid/usbhid/Kconfig \
 	drivers/hid/Kconfig \
 	sound/oss/Kconfig \
-	/home/garrett/l4t-kernel-build-scripts/kernel/nvidia/sound/soc/tegra-virt-alt/Kconfig \
-	/home/garrett/l4t-kernel-build-scripts/kernel/nvidia/sound/soc/tegra-alt/Kconfig \
-	/home/garrett/l4t-kernel-build-scripts/kernel/nvidia/sound/soc/Kconfig \
+	/tmp/claude-1000/s/991230732230/scratchpad/kbt/run/kernel/nvidia/sound/soc/tegra-virt-alt/Kconfig \
+	/tmp/claude-1000/s/991230732230/scratchpad/kbt/run/kernel/nvidia/sound/soc/tegra-alt/Kconfig \
+	/tmp/claude-1000/s/991230732230/scratchpad/kbt/run/kernel/nvidia/sound/soc/Kconfig \
 	sound/soc/generic/Kconfig \
 	sound/soc/codecs/tas2557/Kconfig \
 	sound/soc/codecs/Kconfig \
@@ -500,7 +500,7 @@ deps_config := \
 	sound/aoa/Kconfig \
 	sound/ppc/Kconfig \
 	sound/hda/Kconfig \
-	/home/garrett/l4t-kernel-build-scripts/kernel/nvidia/sound/pci/hda/Kconfig \
+	/tmp/claude-1000/s/991230732230/scratchpad/kbt/run/kernel/nvidia/sound/pci/hda/Kconfig \
 	sound/pci/hda/Kconfig \
 	sound/pci/Kconfig \
 	sound/isa/Kconfig \
@@ -511,12 +511,12 @@ deps_config := \
 	sound/Kconfig \
 	drivers/video/logo/Kconfig \
 	drivers/video/console/Kconfig \
-	/home/garrett/l4t-kernel-build-scripts/kernel/nvidia/drivers/video/tegra/nvmap/Kconfig \
-	/home/garrett/l4t-kernel-build-scripts/kernel/nvidia/drivers/video/tegra/host/Kconfig \
-	/home/garrett/l4t-kernel-build-scripts/kernel/nvidia/drivers/misc/tegra-cec/Kconfig \
-	/home/garrett/l4t-kernel-build-scripts/kernel/nvidia/drivers/video/tegra/Kconfig \
+	/tmp/claude-1000/s/991230732230/scratchpad/kbt/run/kernel/nvidia/drivers/video/tegra/nvmap/Kconfig \
+	/tmp/claude-1000/s/991230732230/scratchpad/kbt/run/kernel/nvidia/drivers/video/tegra/host/Kconfig \
+	/tmp/claude-1000/s/991230732230/scratchpad/kbt/run/kernel/nvidia/drivers/misc/tegra-cec/Kconfig \
+	/tmp/claude-1000/s/991230732230/scratchpad/kbt/run/kernel/nvidia/drivers/video/tegra/Kconfig \
 	drivers/video/tegra/Kconfig \
-	/home/garrett/l4t-kernel-build-scripts/kernel/nvidia/drivers/video/backlight/Kconfig \
+	/tmp/claude-1000/s/991230732230/scratchpad/kbt/run/kernel/nvidia/drivers/video/backlight/Kconfig \
 	drivers/video/backlight/Kconfig \
 	drivers/video/fbdev/mmp/fb/Kconfig \
 	drivers/video/fbdev/mmp/panel/Kconfig \
@@ -529,8 +529,8 @@ deps_config := \
 	drivers/video/fbdev/omap/Kconfig \
 	drivers/video/fbdev/geode/Kconfig \
 	drivers/video/fbdev/Kconfig \
-	/home/garrett/l4t-kernel-build-scripts/kernel/nvidia/drivers/gpu/drm/tegra_udrm/Kconfig \
-	/home/garrett/l4t-kernel-build-scripts/kernel/nvidia/drivers/gpu/drm/Kconfig \
+	/tmp/claude-1000/s/991230732230/scratchpad/kbt/run/kernel/nvidia/drivers/gpu/drm/tegra_udrm/Kconfig \
+	/tmp/claude-1000/s/991230732230/scratchpad/kbt/run/kernel/nvidia/drivers/gpu/drm/Kconfig \
 	drivers/gpu/drm/mediatek/Kconfig \
 	drivers/gpu/drm/hisilicon/kirin/Kconfig \
 	drivers/gpu/drm/hisilicon/Kconfig \
@@ -583,11 +583,11 @@ deps_config := \
 	drivers/video/Kconfig \
 	drivers/media/dvb-frontends/drx39xyj/Kconfig \
 	drivers/media/dvb-frontends/Kconfig \
-	/home/garrett/l4t-kernel-build-scripts/kernel/nvidia/drivers/media/tuners/Kconfig \
+	/tmp/claude-1000/s/991230732230/scratchpad/kbt/run/kernel/nvidia/drivers/media/tuners/Kconfig \
 	drivers/media/tuners/Kconfig \
-	/home/garrett/l4t-kernel-build-scripts/kernel/nvidia/drivers/media/spi/Kconfig \
+	/tmp/claude-1000/s/991230732230/scratchpad/kbt/run/kernel/nvidia/drivers/media/spi/Kconfig \
 	drivers/media/spi/Kconfig \
-	/home/garrett/l4t-kernel-build-scripts/kernel/nvidia/drivers/media/i2c/Kconfig \
+	/tmp/claude-1000/s/991230732230/scratchpad/kbt/run/kernel/nvidia/drivers/media/i2c/Kconfig \
 	drivers/media/i2c/soc_camera/Kconfig \
 	drivers/media/i2c/smiapp/Kconfig \
 	drivers/media/i2c/m5mols/Kconfig \
@@ -605,10 +605,10 @@ deps_config := \
 	drivers/media/radio/Kconfig \
 	drivers/media/mmc/siano/Kconfig \
 	drivers/media/mmc/Kconfig \
-	/home/garrett/l4t-kernel-build-scripts/kernel/nvidia/drivers/media/platform/tegra-vivid/Kconfig \
-	/home/garrett/l4t-kernel-build-scripts/kernel/nvidia/drivers/media/platform/tegra/mipical/Kconfig \
-	/home/garrett/l4t-kernel-build-scripts/kernel/nvidia/drivers/media/platform/tegra/Kconfig \
-	/home/garrett/l4t-kernel-build-scripts/kernel/nvidia/drivers/media/platform/Kconfig \
+	/tmp/claude-1000/s/991230732230/scratchpad/kbt/run/kernel/nvidia/drivers/media/platform/tegra-vivid/Kconfig \
+	/tmp/claude-1000/s/991230732230/scratchpad/kbt/run/kernel/nvidia/drivers/media/platform/tegra/mipical/Kconfig \
+	/tmp/claude-1000/s/991230732230/scratchpad/kbt/run/kernel/nvidia/drivers/media/platform/tegra/Kconfig \
+	/tmp/claude-1000/s/991230732230/scratchpad/kbt/run/kernel/nvidia/drivers/media/platform/Kconfig \
 	drivers/media/platform/sti/c8sectpfe/Kconfig \
 	drivers/media/platform/vivid/Kconfig \
 	drivers/media/platform/atmel/Kconfig \
@@ -689,39 +689,39 @@ deps_config := \
 	drivers/media/dvb-core/Kconfig \
 	drivers/media/v4l2-core/Kconfig \
 	drivers/media/Kconfig \
-	/home/garrett/l4t-kernel-build-scripts/kernel/nvidia/drivers/regulator/Kconfig \
+	/tmp/claude-1000/s/991230732230/scratchpad/kbt/run/kernel/nvidia/drivers/regulator/Kconfig \
 	drivers/regulator/Kconfig \
-	/home/garrett/l4t-kernel-build-scripts/kernel/nvidia/drivers/mfd/Kconfig \
+	/tmp/claude-1000/s/991230732230/scratchpad/kbt/run/kernel/nvidia/drivers/mfd/Kconfig \
 	drivers/mfd/Kconfig \
 	drivers/bcma/Kconfig \
 	drivers/ssb/Kconfig \
-	/home/garrett/l4t-kernel-build-scripts/kernel/nvidia/drivers/watchdog/Kconfig \
+	/tmp/claude-1000/s/991230732230/scratchpad/kbt/run/kernel/nvidia/drivers/watchdog/Kconfig \
 	drivers/watchdog/Kconfig \
-	/home/garrett/l4t-kernel-build-scripts/kernel/nvidia/drivers/thermal/Kconfig \
+	/tmp/claude-1000/s/991230732230/scratchpad/kbt/run/kernel/nvidia/drivers/thermal/Kconfig \
 	drivers/thermal/qcom/Kconfig \
-	/home/garrett/l4t-kernel-build-scripts/kernel/nvidia/drivers/thermal/tegra/Kconfig \
+	/tmp/claude-1000/s/991230732230/scratchpad/kbt/run/kernel/nvidia/drivers/thermal/tegra/Kconfig \
 	drivers/thermal/tegra/Kconfig \
 	drivers/thermal/st/Kconfig \
 	drivers/thermal/samsung/Kconfig \
 	drivers/thermal/ti-soc-thermal/Kconfig \
 	drivers/thermal/int340x_thermal/Kconfig \
 	drivers/thermal/Kconfig \
-	/home/garrett/l4t-kernel-build-scripts/kernel/nvidia/drivers/hwmon/Kconfig \
+	/tmp/claude-1000/s/991230732230/scratchpad/kbt/run/kernel/nvidia/drivers/hwmon/Kconfig \
 	drivers/hwmon/pmbus/Kconfig \
 	drivers/hwmon/Kconfig \
 	drivers/power/supply/Kconfig \
-	/home/garrett/l4t-kernel-build-scripts/kernel/nvidia/drivers/power/reset/Kconfig \
+	/tmp/claude-1000/s/991230732230/scratchpad/kbt/run/kernel/nvidia/drivers/power/reset/Kconfig \
 	drivers/power/reset/Kconfig \
 	drivers/power/avs/Kconfig \
 	drivers/power/Kconfig \
 	drivers/w1/slaves/Kconfig \
 	drivers/w1/masters/Kconfig \
 	drivers/w1/Kconfig \
-	/home/garrett/l4t-kernel-build-scripts/kernel/nvidia/drivers/padctrl/Kconfig \
+	/tmp/claude-1000/s/991230732230/scratchpad/kbt/run/kernel/nvidia/drivers/padctrl/Kconfig \
 	drivers/padctrl/Kconfig \
-	/home/garrett/l4t-kernel-build-scripts/kernel/nvidia/drivers/gpio/Kconfig \
+	/tmp/claude-1000/s/991230732230/scratchpad/kbt/run/kernel/nvidia/drivers/gpio/Kconfig \
 	drivers/gpio/Kconfig \
-	/home/garrett/l4t-kernel-build-scripts/kernel/nvidia/drivers/pinctrl/Kconfig \
+	/tmp/claude-1000/s/991230732230/scratchpad/kbt/run/kernel/nvidia/drivers/pinctrl/Kconfig \
 	drivers/pinctrl/mediatek/Kconfig \
 	drivers/pinctrl/vt8500/Kconfig \
 	drivers/pinctrl/uniphier/Kconfig \
@@ -749,42 +749,42 @@ deps_config := \
 	drivers/hsi/controllers/Kconfig \
 	drivers/hsi/Kconfig \
 	drivers/spmi/Kconfig \
-	/home/garrett/l4t-kernel-build-scripts/kernel/nvidia/drivers/spi/Kconfig \
+	/tmp/claude-1000/s/991230732230/scratchpad/kbt/run/kernel/nvidia/drivers/spi/Kconfig \
 	drivers/spi/Kconfig \
-	/home/garrett/l4t-kernel-build-scripts/kernel/nvidia/drivers/i2c/busses/Kconfig \
+	/tmp/claude-1000/s/991230732230/scratchpad/kbt/run/kernel/nvidia/drivers/i2c/busses/Kconfig \
 	drivers/i2c/busses/Kconfig \
 	drivers/i2c/algos/Kconfig \
 	drivers/i2c/muxes/Kconfig \
 	drivers/i2c/Kconfig \
-	/home/garrett/l4t-kernel-build-scripts/kernel/nvidia/drivers/char/Kconfig \
+	/tmp/claude-1000/s/991230732230/scratchpad/kbt/run/kernel/nvidia/drivers/char/Kconfig \
 	drivers/char/xillybus/Kconfig \
 	drivers/s390/char/Kconfig \
 	drivers/char/tpm/st33zp24/Kconfig \
 	drivers/char/tpm/Kconfig \
 	drivers/char/pcmcia/Kconfig \
-	/home/garrett/l4t-kernel-build-scripts/kernel/nvidia/drivers/char/hw_random/Kconfig \
+	/tmp/claude-1000/s/991230732230/scratchpad/kbt/run/kernel/nvidia/drivers/char/hw_random/Kconfig \
 	drivers/char/hw_random/Kconfig \
 	drivers/char/ipmi/Kconfig \
 	drivers/tty/hvc/Kconfig \
 	drivers/tty/serdev/Kconfig \
-	/home/garrett/l4t-kernel-build-scripts/kernel/nvidia/drivers/tty/serial/Kconfig \
+	/tmp/claude-1000/s/991230732230/scratchpad/kbt/run/kernel/nvidia/drivers/tty/serial/Kconfig \
 	drivers/tty/serial/8250/Kconfig \
 	drivers/tty/serial/Kconfig \
 	drivers/tty/Kconfig \
 	drivers/char/Kconfig \
-	/home/garrett/l4t-kernel-build-scripts/kernel/nvidia/drivers/input/Kconfig \
+	/tmp/claude-1000/s/991230732230/scratchpad/kbt/run/kernel/nvidia/drivers/input/Kconfig \
 	drivers/input/gameport/Kconfig \
 	drivers/input/serio/Kconfig \
 	drivers/input/rmi4/Kconfig \
 	drivers/input/misc/Kconfig \
-	/home/garrett/l4t-kernel-build-scripts/kernel/nvidia/drivers/input/touchscreen/Kconfig \
+	/tmp/claude-1000/s/991230732230/scratchpad/kbt/run/kernel/nvidia/drivers/input/touchscreen/Kconfig \
 	drivers/input/touchscreen/stm/Kconfig \
 	drivers/input/touchscreen/Kconfig \
 	drivers/input/tablet/Kconfig \
 	drivers/input/joystick/iforce/Kconfig \
 	drivers/input/joystick/Kconfig \
 	drivers/input/mouse/Kconfig \
-	/home/garrett/l4t-kernel-build-scripts/kernel/nvidia/drivers/input/keyboard/Kconfig \
+	/tmp/claude-1000/s/991230732230/scratchpad/kbt/run/kernel/nvidia/drivers/input/keyboard/Kconfig \
 	drivers/input/keyboard/Kconfig \
 	drivers/input/Kconfig \
 	drivers/lightnvm/Kconfig \
@@ -799,18 +799,18 @@ deps_config := \
 	drivers/isdn/hisax/Kconfig \
 	drivers/isdn/i4l/Kconfig \
 	drivers/isdn/Kconfig \
-	/home/garrett/l4t-kernel-build-scripts/kernel/nvidia/drivers/net/Kconfig \
+	/tmp/claude-1000/s/991230732230/scratchpad/kbt/run/kernel/nvidia/drivers/net/Kconfig \
 	drivers/net/hyperv/Kconfig \
 	drivers/net/ieee802154/Kconfig \
 	drivers/net/wan/Kconfig \
 	drivers/net/wimax/i2400m/Kconfig \
 	drivers/net/wimax/Kconfig \
-	/home/garrett/l4t-kernel-build-scripts/kernel/nvidia/drivers/net/wireless/realtek/rtl8821au/Kconfig \
-	/home/garrett/l4t-kernel-build-scripts/kernel/nvidia/drivers/net/wireless/realtek/rtl8814au/Kconfig \
-	/home/garrett/l4t-kernel-build-scripts/kernel/nvidia/drivers/net/wireless/realtek/rtl8812au/Kconfig \
-	/home/garrett/l4t-kernel-build-scripts/kernel/nvidia/drivers/net/wireless/bcmdhd_pcie/Kconfig \
-	/home/garrett/l4t-kernel-build-scripts/kernel/nvidia/drivers/net/wireless/bcmdhd/Kconfig \
-	/home/garrett/l4t-kernel-build-scripts/kernel/nvidia/drivers/net/wireless/Kconfig \
+	/tmp/claude-1000/s/991230732230/scratchpad/kbt/run/kernel/nvidia/drivers/net/wireless/realtek/rtl8821au/Kconfig \
+	/tmp/claude-1000/s/991230732230/scratchpad/kbt/run/kernel/nvidia/drivers/net/wireless/realtek/rtl8814au/Kconfig \
+	/tmp/claude-1000/s/991230732230/scratchpad/kbt/run/kernel/nvidia/drivers/net/wireless/realtek/rtl8812au/Kconfig \
+	/tmp/claude-1000/s/991230732230/scratchpad/kbt/run/kernel/nvidia/drivers/net/wireless/bcmdhd_pcie/Kconfig \
+	/tmp/claude-1000/s/991230732230/scratchpad/kbt/run/kernel/nvidia/drivers/net/wireless/bcmdhd/Kconfig \
+	/tmp/claude-1000/s/991230732230/scratchpad/kbt/run/kernel/nvidia/drivers/net/wireless/Kconfig \
 	drivers/net/wireless/zydas/zd1211rw/Kconfig \
 	drivers/net/wireless/zydas/Kconfig \
 	drivers/net/wireless/ti/wlcore/Kconfig \
@@ -858,7 +858,7 @@ deps_config := \
 	drivers/net/wireless/ath/Kconfig \
 	drivers/net/wireless/admtek/Kconfig \
 	drivers/net/wireless/Kconfig \
-	/home/garrett/l4t-kernel-build-scripts/kernel/nvidia/drivers/net/usb/Kconfig \
+	/tmp/claude-1000/s/991230732230/scratchpad/kbt/run/kernel/nvidia/drivers/net/usb/Kconfig \
 	drivers/net/usb/Kconfig \
 	drivers/s390/net/Kconfig \
 	drivers/net/slip/Kconfig \
@@ -867,7 +867,7 @@ deps_config := \
 	drivers/net/phy/Kconfig \
 	drivers/net/hippi/Kconfig \
 	drivers/net/fddi/Kconfig \
-	/home/garrett/l4t-kernel-build-scripts/kernel/nvidia/drivers/net/ethernet/Kconfig \
+	/tmp/claude-1000/s/991230732230/scratchpad/kbt/run/kernel/nvidia/drivers/net/ethernet/Kconfig \
 	drivers/net/ethernet/xircom/Kconfig \
 	drivers/net/ethernet/xilinx/Kconfig \
 	drivers/net/ethernet/wiznet/Kconfig \
@@ -891,7 +891,7 @@ deps_config := \
 	drivers/net/ethernet/rocker/Kconfig \
 	drivers/net/ethernet/rdc/Kconfig \
 	drivers/net/ethernet/renesas/Kconfig \
-	/home/garrett/l4t-kernel-build-scripts/kernel/nvidia/drivers/net/ethernet/realtek/Kconfig \
+	/tmp/claude-1000/s/991230732230/scratchpad/kbt/run/kernel/nvidia/drivers/net/ethernet/realtek/Kconfig \
 	drivers/net/ethernet/realtek/Kconfig \
 	drivers/net/ethernet/qualcomm/Kconfig \
 	drivers/net/ethernet/qlogic/Kconfig \
@@ -900,9 +900,9 @@ deps_config := \
 	drivers/net/ethernet/oki-semi/pch_gbe/Kconfig \
 	drivers/net/ethernet/oki-semi/Kconfig \
 	drivers/net/ethernet/nxp/Kconfig \
-	/home/garrett/l4t-kernel-build-scripts/kernel/nvidia/drivers/net/ethernet/nvidia/pcie/Kconfig \
-	/home/garrett/l4t-kernel-build-scripts/kernel/nvidia/drivers/net/ethernet/nvidia/Kconfig \
-	/home/garrett/l4t-kernel-build-scripts/kernel/nvidia/drivers/net/ethernet/nvidia/eqos/Kconfig \
+	/tmp/claude-1000/s/991230732230/scratchpad/kbt/run/kernel/nvidia/drivers/net/ethernet/nvidia/pcie/Kconfig \
+	/tmp/claude-1000/s/991230732230/scratchpad/kbt/run/kernel/nvidia/drivers/net/ethernet/nvidia/Kconfig \
+	/tmp/claude-1000/s/991230732230/scratchpad/kbt/run/kernel/nvidia/drivers/net/ethernet/nvidia/eqos/Kconfig \
 	drivers/net/ethernet/nvidia/Kconfig \
 	drivers/net/ethernet/nuvoton/Kconfig \
 	drivers/net/ethernet/8390/Kconfig \
@@ -986,7 +986,7 @@ deps_config := \
 	drivers/md/persistent-data/Kconfig \
 	drivers/md/bcache/Kconfig \
 	drivers/md/Kconfig \
-	/home/garrett/l4t-kernel-build-scripts/kernel/nvidia/drivers/ata/Kconfig \
+	/tmp/claude-1000/s/991230732230/scratchpad/kbt/run/kernel/nvidia/drivers/ata/Kconfig \
 	drivers/ata/Kconfig \
 	drivers/scsi/osd/Kconfig \
 	drivers/scsi/device_handler/Kconfig \
@@ -995,7 +995,7 @@ deps_config := \
 	drivers/scsi/arm/Kconfig \
 	drivers/scsi/qla4xxx/Kconfig \
 	drivers/scsi/qla2xxx/Kconfig \
-	/home/garrett/l4t-kernel-build-scripts/kernel/nvidia/drivers/scsi/ufs/Kconfig \
+	/tmp/claude-1000/s/991230732230/scratchpad/kbt/run/kernel/nvidia/drivers/scsi/ufs/Kconfig \
 	drivers/scsi/ufs/Kconfig \
 	drivers/scsi/smartpqi/Kconfig \
 	drivers/scsi/mpt3sas/Kconfig \
@@ -1016,12 +1016,12 @@ deps_config := \
 	drivers/scsi/libsas/Kconfig \
 	drivers/scsi/Kconfig \
 	drivers/ide/Kconfig \
-	/home/garrett/l4t-kernel-build-scripts/kernel/nvidia/drivers/misc/eventlib/Kconfig \
-	/home/garrett/l4t-kernel-build-scripts/kernel/nvidia/drivers/misc/tegra-profiler/Kconfig \
-	/home/garrett/l4t-kernel-build-scripts/kernel/nvidia/drivers/misc/nvs-aonsh/Kconfig \
-	/home/garrett/l4t-kernel-build-scripts/kernel/nvidia/drivers/misc/nvs/Kconfig \
-	/home/garrett/l4t-kernel-build-scripts/kernel/nvidia/drivers/misc/nvs-dfsh/Kconfig \
-	/home/garrett/l4t-kernel-build-scripts/kernel/nvidia/drivers/misc/Kconfig \
+	/tmp/claude-1000/s/991230732230/scratchpad/kbt/run/kernel/nvidia/drivers/misc/eventlib/Kconfig \
+	/tmp/claude-1000/s/991230732230/scratchpad/kbt/run/kernel/nvidia/drivers/misc/tegra-profiler/Kconfig \
+	/tmp/claude-1000/s/991230732230/scratchpad/kbt/run/kernel/nvidia/drivers/misc/nvs-aonsh/Kconfig \
+	/tmp/claude-1000/s/991230732230/scratchpad/kbt/run/kernel/nvidia/drivers/misc/nvs/Kconfig \
+	/tmp/claude-1000/s/991230732230/scratchpad/kbt/run/kernel/nvidia/drivers/misc/nvs-dfsh/Kconfig \
+	/tmp/claude-1000/s/991230732230/scratchpad/kbt/run/kernel/nvidia/drivers/misc/Kconfig \
 	drivers/misc/inter-tegra/Kconfig \
 	drivers/misc/cxl/Kconfig \
 	drivers/misc/echo/Kconfig \
@@ -1040,7 +1040,7 @@ deps_config := \
 	drivers/nvme/target/Kconfig \
 	drivers/nvme/host/Kconfig \
 	drivers/nvme/Kconfig \
-	/home/garrett/l4t-kernel-build-scripts/kernel/nvidia/drivers/block/Kconfig \
+	/tmp/claude-1000/s/991230732230/scratchpad/kbt/run/kernel/nvidia/drivers/block/Kconfig \
 	drivers/s390/block/Kconfig \
 	drivers/block/drbd/Kconfig \
 	drivers/block/zram/Kconfig \
@@ -1058,7 +1058,7 @@ deps_config := \
 	drivers/mtd/lpddr/Kconfig \
 	drivers/mtd/onenand/Kconfig \
 	drivers/mtd/nand/Kconfig \
-	/home/garrett/l4t-kernel-build-scripts/kernel/nvidia/drivers/mtd/devices/Kconfig \
+	/tmp/claude-1000/s/991230732230/scratchpad/kbt/run/kernel/nvidia/drivers/mtd/devices/Kconfig \
 	drivers/mtd/devices/Kconfig \
 	drivers/mtd/maps/Kconfig \
 	drivers/mtd/chips/Kconfig \
@@ -1104,10 +1104,10 @@ deps_config := \
 	net/irda/irnet/Kconfig \
 	net/irda/irlan/Kconfig \
 	net/irda/Kconfig \
-	/home/garrett/l4t-kernel-build-scripts/kernel/nvidia/drivers/net/can/nvsec/Kconfig \
-	/home/garrett/l4t-kernel-build-scripts/kernel/nvidia/drivers/net/can/mttcan/ivc/Kconfig \
-	/home/garrett/l4t-kernel-build-scripts/kernel/nvidia/drivers/net/can/mttcan/native/Kconfig \
-	/home/garrett/l4t-kernel-build-scripts/kernel/nvidia/drivers/net/can/Kconfig \
+	/tmp/claude-1000/s/991230732230/scratchpad/kbt/run/kernel/nvidia/drivers/net/can/nvsec/Kconfig \
+	/tmp/claude-1000/s/991230732230/scratchpad/kbt/run/kernel/nvidia/drivers/net/can/mttcan/ivc/Kconfig \
+	/tmp/claude-1000/s/991230732230/scratchpad/kbt/run/kernel/nvidia/drivers/net/can/mttcan/native/Kconfig \
+	/tmp/claude-1000/s/991230732230/scratchpad/kbt/run/kernel/nvidia/drivers/net/can/Kconfig \
 	drivers/net/can/usb/Kconfig \
 	drivers/net/can/spi/Kconfig \
 	drivers/net/can/softing/Kconfig \
@@ -1178,7 +1178,7 @@ deps_config := \
 	drivers/cpufreq/Kconfig \
 	drivers/cpuidle/Kconfig.powerpc \
 	drivers/cpuidle/Kconfig.mips \
-	/home/garrett/l4t-kernel-build-scripts/kernel/nvidia/drivers/cpuidle/Kconfig.arm \
+	/tmp/claude-1000/s/991230732230/scratchpad/kbt/run/kernel/nvidia/drivers/cpuidle/Kconfig.arm \
 	drivers/cpuidle/Kconfig.arm \
 	drivers/cpuidle/Kconfig \
 	kernel/power/Kconfig \
@@ -1186,14 +1186,14 @@ deps_config := \
 	mm/Kconfig \
 	kernel/Kconfig.hz \
 	kernel/Kconfig.preempt \
-	/home/garrett/l4t-kernel-build-scripts/kernel/nvidia/drivers/pci/ep/Kconfig \
-	/home/garrett/l4t-kernel-build-scripts/kernel/nvidia/drivers/pci/Kconfig \
-	/home/garrett/l4t-kernel-build-scripts/kernel/nvidia/drivers/pci/endpoint/functions/Kconfig \
+	/tmp/claude-1000/s/991230732230/scratchpad/kbt/run/kernel/nvidia/drivers/pci/ep/Kconfig \
+	/tmp/claude-1000/s/991230732230/scratchpad/kbt/run/kernel/nvidia/drivers/pci/Kconfig \
+	/tmp/claude-1000/s/991230732230/scratchpad/kbt/run/kernel/nvidia/drivers/pci/endpoint/functions/Kconfig \
 	drivers/pci/endpoint/functions/Kconfig \
 	drivers/pci/endpoint/Kconfig \
-	/home/garrett/l4t-kernel-build-scripts/kernel/nvidia/drivers/pci/host/Kconfig \
+	/tmp/claude-1000/s/991230732230/scratchpad/kbt/run/kernel/nvidia/drivers/pci/host/Kconfig \
 	drivers/pci/host/Kconfig \
-	/home/garrett/l4t-kernel-build-scripts/kernel/nvidia/drivers/pci/dwc/Kconfig \
+	/tmp/claude-1000/s/991230732230/scratchpad/kbt/run/kernel/nvidia/drivers/pci/dwc/Kconfig \
 	drivers/pci/dwc/Kconfig \
 	drivers/pci/hotplug/Kconfig \
 	drivers/pci/pcie/aer/Kconfig.debug \
