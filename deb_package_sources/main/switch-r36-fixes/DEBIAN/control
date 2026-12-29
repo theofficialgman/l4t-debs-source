@@ -1,5 +1,5 @@
 Package: switch-r36-fixes
-Version: 1.0-1
+Version: 1.0-2
 Architecture: arm64
 Maintainer: theofficialgman <dofficialgman@gmail.com>
 Depends: libc6 (>= 2.38), nvidia-l4t-core (>= 36.5), nvidia-l4t-core (<< 36.6), nvidia-l4t-multimedia-utils (>= 36.5), nvidia-l4t-multimedia (>= 36.5)
