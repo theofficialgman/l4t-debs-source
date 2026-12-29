@@ -1,0 +1,5 @@
+#!/bin/bash
+
+if [ upgrade != "$1" ]; then
+    dpkg-divert --package nvidia-bsp-36-5 --add --rename --divert /etc/apt/preferences.d/00-switch-bsp-restrictions.orig /etc/apt/preferences.d/00-switch-bsp-restrictions
+fi

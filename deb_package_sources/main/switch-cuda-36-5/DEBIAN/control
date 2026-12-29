@@ -1,0 +1,15 @@
+Package: switch-cuda-36-5
+Version: 1.0-0
+Architecture: all
+Maintainer: theofficialgman <dofficialgman@gmail.com>
+Pre-Depends: xdelta3
+Depends: nvidia-l4t-cuda (>= 36.5), nvidia-l4t-cuda (<< 36.6), ca-certificates
+Section: embedded
+Priority: optional
+Homepage: https://gitlab.com/switchroot
+Description: NVIDIA's CUDA 12.6 repository for L4T 36.5.2 on the Tegra X1
+ Adds NVIDIA's own Jetson repository, limited to the CUDA packages that work
+ on the Tegra X1. Run apt update, then install for example
+ cuda-libraries-12-6 or cuda-toolkit-12-6.
+ Also makes cuFFT work with large transforms, with a binary diff that is
+ applied on the device and undone when this package is removed.

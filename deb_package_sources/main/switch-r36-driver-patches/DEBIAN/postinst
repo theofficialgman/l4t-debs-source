@@ -1,0 +1,5 @@
+#!/bin/sh
+case "$1" in
+configure|triggered|abort-remove) /usr/lib/switch-r36-driver-patches/driver-patches apply || true;;
+esac
+exit 0

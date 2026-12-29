@@ -1,0 +1,14 @@
+{
+    "KPackageStructure": "KWin/Script",
+    "KPlugin": {
+        "Id": "fullscreen-direct",
+        "Name": "Full-screen windows without effects",
+        "Description": "Switches desktop effects off while a window is full screen, so that it goes straight to the display",
+        "Icon": "preferences-system-windows-script-test",
+        "License": "GPL",
+        "Version": "1.0",
+        "EnabledByDefault": true
+    },
+    "X-Plasma-API": "javascript",
+    "X-Plasma-MainScript": "code/main.js"
+}

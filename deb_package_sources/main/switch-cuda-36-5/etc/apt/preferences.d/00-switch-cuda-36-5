@@ -1,0 +1,9 @@
+Explanation: NVIDIA's Jetson repository is for Orin. Only take what works on the Tegra X1:
+Explanation: no L4T packages, no TensorRT (Orin code only), no cuda-compat (a driver library for Orin)
+Package: *
+Pin: origin repo.download.nvidia.com
+Pin-Priority: -1
+
+Package: cuda cuda-12* cuda-cccl-* cuda-command-line-tools-* cuda-compiler-* cuda-crt-* cuda-cudart-* cuda-cuobjdump-* cuda-cupti-* cuda-cuxxfilt-* cuda-documentation-* cuda-driver-dev-* cuda-gdb-* cuda-libraries-* cuda-minimal-build-* cuda-nsight-compute-* cuda-nvcc-* cuda-nvdisasm-* cuda-nvml-dev-* cuda-nvprune-* cuda-nvrtc-* cuda-nvtx-* cuda-nvvm-* cuda-profiler-api-* cuda-runtime-* cuda-sanitizer-* cuda-toolkit* cuda-tools-* cuda-visual-tools-* nsight-compute-* gds-tools-* libcublas-* libcudla-* libcufft-* libcufile-* libcurand-* libcusolver-* libcusparse-* libnpp-* libnvfatbin-* libnvjitlink-* libnvjpeg-* cudnn* libcudnn*
+Pin: origin repo.download.nvidia.com
+Pin-Priority: 500

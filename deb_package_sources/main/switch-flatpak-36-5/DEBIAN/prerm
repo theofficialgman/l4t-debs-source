@@ -1,0 +1,3 @@
+#!/bin/bash
+
+if [ remove = "$1" ]; then /usr/lib/switch-flatpak-36-5/gl-extension remove; fi

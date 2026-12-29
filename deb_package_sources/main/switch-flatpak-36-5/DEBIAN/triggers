@@ -1,0 +1,5 @@
+interest-noawait switch-flatpak-36-5
+interest-noawait /usr/lib/aarch64-linux-gnu/nvidia
+interest-noawait /usr/lib/aarch64-linux-gnu/tegra-egl
+interest-noawait /usr/lib/aarch64-linux-gnu/libVkLayer_aliasfix.so
+interest-noawait /usr/lib/aarch64-linux-gnu/libVkLayer_vkvideofix.so

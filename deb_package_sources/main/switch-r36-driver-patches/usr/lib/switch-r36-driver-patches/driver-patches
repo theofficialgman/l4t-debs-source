@@ -1,0 +1,23 @@
+#!/bin/sh
+# driver-patches apply|restore|check: files that match neither checksum are left alone
+L=/usr/lib/aarch64-linux-gnu/nvidia; S=/usr/share/switch-r36-driver-patches
+sum() { sha256sum < "$1" | cut -d' ' -f1; }
+rc=0; new=
+while read -r f orig patched; do
+	p=$L/$f
+	[ -f "$p" ] || { echo "$f: not installed"; continue; }
+	now=$(sum "$p")
+	case "$1:$now" in
+	apply:$orig) diff=patch want=$patched;;
+	restore:$patched) diff=reverse want=$orig;;
+	*:$orig) echo "$f: original"; continue;;
+	*:$patched) echo "$f: patched"; continue;;
+	*) echo "$f: unknown version, left alone"; rc=1; continue;;
+	esac
+	# a new file, then a rename: running programs keep the old one
+	if bspatch "$p" "$p.dpatch" "$S/$f.$diff" && [ "$(sum "$p.dpatch")" = "$want" ] && chmod 644 "$p.dpatch" && sync "$p.dpatch" && mv -f "$p.dpatch" "$p"; then echo "$f: $1 done"; new=1
+	else rm -f "$p.dpatch"; echo "$f: $1 FAILED, left as it was"; rc=1; fi
+done < $S/files
+# the Flatpak copy of the driver has to follow (only works inside a package script)
+[ -z "$new" ] || [ -z "$DPKG_MAINTSCRIPT_PACKAGE" ] || dpkg-trigger --no-await switch-flatpak-36-5 2> /dev/null
+exit $rc

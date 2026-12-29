@@ -1,0 +1,5 @@
+#!/bin/sh
+case "$1" in
+configure|triggered|abort-remove) /usr/lib/switch-cuda-36-5/cufft-patch apply || true;;
+esac
+exit 0

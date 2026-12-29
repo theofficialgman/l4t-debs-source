@@ -1,0 +1,3 @@
+/etc/apt/sources.list.d/nvidia-jetson-cuda-36-5.list
+/etc/apt/preferences.d/00-switch-cuda-36-5
+/etc/apt/keyrings/nvidia-jetson.gpg

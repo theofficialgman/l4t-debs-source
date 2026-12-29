@@ -1,0 +1,12 @@
+Package: switch-r36-fixes
+Version: 1.0-1
+Architecture: arm64
+Maintainer: theofficialgman <dofficialgman@gmail.com>
+Depends: libc6 (>= 2.38), nvidia-l4t-core (>= 36.5), nvidia-l4t-core (<< 36.6), nvidia-l4t-multimedia-utils (>= 36.5), nvidia-l4t-multimedia (>= 36.5)
+Section: embedded
+Priority: optional
+Homepage: https://gitlab.com/switchroot
+Description: Tegra X1 fixes for L4T 36.5.2
+ Vulkan layers (rendering fixes, hardware video decoding), a libnvbuf_utils
+ replacement for programs built for L4T 32, and KWin settings against stutter,
+ and an X server module that lets 32-bit windows go straight to the display.

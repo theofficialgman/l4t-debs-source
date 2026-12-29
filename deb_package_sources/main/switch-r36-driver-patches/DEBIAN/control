@@ -1,0 +1,13 @@
+Package: switch-r36-driver-patches
+Version: 1.0-0
+Architecture: all
+Maintainer: theofficialgman <dofficialgman@gmail.com>
+Pre-Depends: bsdiff
+Depends: nvidia-l4t-3d-core (>= 36.5), nvidia-l4t-3d-core (<< 36.6), nvidia-l4t-multimedia (>= 36.5), nvidia-l4t-multimedia (<< 36.6)
+Section: embedded
+Priority: optional
+Homepage: https://gitlab.com/switchroot
+Description: Tegra X1 driver patches for L4T 36.5.2
+ Fixes 10-bit HEVC decoding and H.264/HEVC encoding, and lowers the cost of
+ small Vulkan draws. Applied on the device as binary diffs, undone when this
+ package is removed. ONLY FOR THE TEGRA X1, not valid for other NVIDIA GPUs.

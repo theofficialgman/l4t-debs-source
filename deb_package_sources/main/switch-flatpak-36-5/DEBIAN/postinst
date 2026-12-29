@@ -1,0 +1,12 @@
+#!/bin/bash
+
+/usr/lib/switch-flatpak-36-5/gl-extension update || echo "Flatpak programs have no 3D acceleration: the driver could not be linked" >&2
+[ triggered != "$1" ] || exit 0
+
+flatpak remote-add --if-not-exists flathub https://flathub.org/repo/flathub.flatpakrepo
+
+flatpak override --device=all --share=network --filesystem=/sys
+
+[ -d /home ] && cd /home && for user in *; do
+	su - $user -c "flatpak override --user --device=all --share=network --filesystem=/sys" || true
+done || true

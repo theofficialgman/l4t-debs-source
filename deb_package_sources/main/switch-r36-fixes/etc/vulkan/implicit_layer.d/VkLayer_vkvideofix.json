@@ -1,0 +1,12 @@
+{
+  "file_format_version": "1.1.2",
+  "layer": {
+    "name": "VK_LAYER_SWITCHROOT_vkvideofix",
+    "type": "GLOBAL",
+    "library_path": "/usr/lib/aarch64-linux-gnu/libVkLayer_vkvideofix.so",
+    "api_version": "1.3.0",
+    "implementation_version": "1",
+    "description": "Tegra X1: make Vulkan Video decoding work with the L4T 36.5.2 driver",
+    "disable_environment": { "DISABLE_VKVIDEOFIX": "1" }
+  }
+}

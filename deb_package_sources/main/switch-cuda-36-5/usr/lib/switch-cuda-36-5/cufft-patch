@@ -1,0 +1,21 @@
+#!/bin/sh
+# cufft-patch apply|restore|check: files that match neither checksum are left alone
+L=/usr/local/cuda-12.6/targets/aarch64-linux/lib; S=/usr/share/switch-cuda-36-5
+sum() { sha256sum < "$1" | cut -d' ' -f1; }
+rc=0
+while read -r f orig patched; do
+	p=$L/$f
+	[ -f "$p" ] || { echo "$f: not installed"; continue; }
+	now=$(sum "$p")
+	case "$1:$now" in
+	apply:$orig) diff=patch want=$patched;;
+	restore:$patched) diff=reverse want=$orig;;
+	*:$orig) echo "$f: original"; continue;;
+	*:$patched) echo "$f: patched"; continue;;
+	*) echo "$f: unknown version, left alone"; rc=1; continue;;
+	esac
+	# a new file, then a rename: running programs keep the old one
+	if xdelta3 -d -f -s "$p" "$S/$f.$diff" "$p.dpatch" && [ "$(sum "$p.dpatch")" = "$want" ] && chmod 644 "$p.dpatch" && sync "$p.dpatch" && mv -f "$p.dpatch" "$p"; then echo "$f: $1 done"
+	else rm -f "$p.dpatch"; echo "$f: $1 FAILED, left as it was"; rc=1; fi
+done < $S/files
+exit $rc

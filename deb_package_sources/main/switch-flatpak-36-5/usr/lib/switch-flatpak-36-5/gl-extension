@@ -1,0 +1,24 @@
+#!/bin/bash
+# gl-extension update|remove: give Flatpak programs the installed 36.5.2 driver, as an "unmanaged" GL extension (a plain folder).
+# The files are hard links to the installed ones, so they take no space, and the driver patches apply in Flatpak too.
+# dpkg and the driver patches replace files instead of writing into them, so the links go stale: run this again after a change.
+NAME=nvidia-tegra-36-5-2; L=/usr/lib/aarch64-linux-gnu
+D=/var/lib/flatpak/extension/org.freedesktop.Platform.GL.$NAME/aarch64
+case "$1" in
+update)
+	set -e
+	N=$D/new; rm -rf "$N"; mkdir -p "$N"/{lib,glvnd/egl_vendor.d,vulkan/icd.d,vulkan/implicit_layer.d,egl/egl_external_platform.d}
+	how=-dl; cp -l $L/nvidia/nvidia_icd.json "$N/lib/" 2> /dev/null || how=-d   # copies if /var is another file system
+	cp $how $L/nvidia/lib*.so* $L/tegra-egl/lib*.so* $L/libVkLayer_aliasfix.so $L/libVkLayer_vkvideofix.so "$N/lib/"
+	rm -f "$N/lib/nvidia_icd.json"
+	# ldconfig's links with the names of the real libv4l: not for the sandbox
+	rm -f "$N"/lib/libv4l2.so.0 "$N"/lib/libv4lconvert.so.0
+	cp $L/tegra-egl/nvidia.json "$N/glvnd/egl_vendor.d/"; cp $L/nvidia/nvidia_icd.json "$N/vulkan/icd.d/"
+	cp /usr/share/egl/egl_external_platform.d/nvidia_*.json "$N/egl/egl_external_platform.d/"
+	for l in aliasfix vkvideofix; do
+		sed "s#$L/libVkLayer#$L/GL/$NAME/lib/libVkLayer#" /etc/vulkan/implicit_layer.d/VkLayer_$l.json > "$N/vulkan/implicit_layer.d/VkLayer_$l.json"
+	done
+	rm -rf "$D/old"; [ ! -d "$D/1.4" ] || mv "$D/1.4" "$D/old"
+	mv "$N" "$D/1.4"; rm -rf "$D/old";;
+remove) rm -rf "/var/lib/flatpak/extension/org.freedesktop.Platform.GL.$NAME";;
+esac

@@ -1,0 +1,14 @@
+Package: nvidia-bsp-36-5
+Version: 1.0-1
+Architecture: all
+Maintainer: theofficialgman <dofficialgman@gmail.com>
+Depends: nvidia-l4t-configs (>= 36.5.2-20260716114719+switch1), nvidia-l4t-init (>= 36.5.2-20260716114719+switch1), nvidia-l4t-firmware (>= 36.5.2-20260716114719+switch1), nvidia-l4t-core (>= 36.5.2-20260716114719+switch1), nvidia-l4t-wayland (>= 36.5.2-20260716114719+switch1), nvidia-l4t-x11 (= 36.5.2-20260716114719), nvidia-l4t-3d-core (= 36.5.2-20260716114719), nvidia-l4t-cuda (= 36.5.2-20260716114719), nvidia-l4t-nvsci (= 36.5.2-20260716114719), nvidia-l4t-nvml (= 36.5.2-20260716114719), nvidia-l4t-multimedia (= 36.5.2-20260716114719), nvidia-l4t-multimedia-utils (= 36.5.2-20260716114719), nvidia-l4t-oem-config (>= 36.5.2-20260716114719+switch1), switch-r36-fixes, notify-osd
+Recommends: switch-r36-driver-patches
+Breaks: switch-bsp (<< 5.1.2-35)
+Conflicts: nvidia-l4t-tools, nvidia-l4t-libvulkan, nvidia-bsp-32-3, nvidia-bsp-32-7, switch-flatpak, switch-flatpak-32-7
+Replaces: nvidia-l4t-tools, nvidia-bsp-32-3, nvidia-bsp-32-7
+Provides: nvidia-l4t-tools (= 36.5.2-20260716114719)
+Section: embedded
+Priority: required
+Homepage: https://gitlab.com/switchroot
+Description: L4T BSP 36.5.2 Meta Package

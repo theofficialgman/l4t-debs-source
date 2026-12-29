@@ -1,0 +1,10 @@
+#!/bin/bash
+set -e
+
+if [ configure = "$1" ]; then
+    # every 32.x package is gone now, so "tegra" can become the link to "nvidia" that 36.5.2 expects
+    /usr/lib/nvidia-l4t-core/tegra-link link
+    # the r36 GPU module only loads at the next boot
+    touch /var/run/reboot-required || true
+    echo "L4T 36.5.2 installed. Reboot now: 3D programs cannot start until then." >&2
+fi

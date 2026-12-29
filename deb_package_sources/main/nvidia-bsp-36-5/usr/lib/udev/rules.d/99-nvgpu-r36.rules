@@ -1,0 +1,2 @@
+# device nodes of the 36.5.2 nvgpu module (/dev/nvgpu/igpu0/*): same access as /dev/nvhost-*-gpu
+DEVPATH=="*/57000000.gpu/*", KERNEL!="*dbg*|*prof*", ENV{DEVNAME}=="/dev/nvgpu/*", OWNER="root", GROUP="video", MODE="0660"

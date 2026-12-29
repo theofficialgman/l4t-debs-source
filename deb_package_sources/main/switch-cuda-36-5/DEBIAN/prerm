@@ -1,0 +1,4 @@
+#!/bin/sh
+# on an upgrade too: the next version's diffs start from the original files
+/usr/lib/switch-cuda-36-5/cufft-patch restore || true
+exit 0
