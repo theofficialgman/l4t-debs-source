@@ -1,0 +1,10 @@
+Package: nvidia-l4t-oem-config
+Version: 36.5.2-20260716114719+switch1
+Architecture: arm64
+Provides: nvidia-l4t-oem-config (= 36.5.2-20260716114719)
+Maintainer: NVIDIA Corporation
+Pre-Depends: nvidia-l4t-core (>> 36.5-0), nvidia-l4t-core (<< 36.6-0)
+Section: Utils
+Priority: standard
+Homepage: http://developer.nvidia.com/jetson
+Description: NVIDIA OEM-Config Package

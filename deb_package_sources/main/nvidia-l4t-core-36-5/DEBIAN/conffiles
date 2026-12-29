@@ -1,0 +1,2 @@
+/etc/ld.so.conf.d/nvidia-tegra.conf
+/etc/nv_tegra_release

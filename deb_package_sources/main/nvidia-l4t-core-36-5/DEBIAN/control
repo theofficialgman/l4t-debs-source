@@ -1,0 +1,12 @@
+Package: nvidia-l4t-core
+Version: 36.5.2-20260716114719+switch1
+Architecture: arm64
+Provides: nvidia-l4t-core (= 36.5.2-20260716114719)
+Maintainer: NVIDIA Corporation
+Depends: libc6, libegl1, libexpat1, libgcc-s1, libstdc++6
+Conflicts: nvidia-l4t-ccp-generic
+Replaces: nvidia-l4t-ccp-generic
+Section: libs
+Priority: standard
+Homepage: http://developer.nvidia.com/jetson
+Description: NVIDIA Core Package

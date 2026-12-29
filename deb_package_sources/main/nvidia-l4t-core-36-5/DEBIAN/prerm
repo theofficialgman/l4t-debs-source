@@ -1,0 +1,4 @@
+#!/bin/bash
+set -e
+# 32.x packages put files into a real "tegra" folder: bring it back before they are unpacked
+if [ upgrade = "$1" ] && dpkg --compare-versions "$2" lt 36; then /usr/lib/nvidia-l4t-core/tegra-link unlink; fi

@@ -1,0 +1,3 @@
+/etc/nv-oem-config.conf.t210
+/etc/systemd/nv-oem-config-post.sh
+/etc/systemd/nv-oem-config.sh

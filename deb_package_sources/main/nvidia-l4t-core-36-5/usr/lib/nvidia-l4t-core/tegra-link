@@ -1,0 +1,21 @@
+#!/bin/bash
+# tegra-link link|unlink: 36.5.2 has /usr/lib/aarch64-linux-gnu/tegra as a link to "nvidia", 32.x as a real folder.
+# dpkg never turns one into the other. Files in the folder that no package owns (Switchroot's ld.so.conf, which
+# update-alternatives uses) are kept and come back with "unlink".
+set -e
+T=/usr/lib/aarch64-linux-gnu/tegra; OLD=/var/lib/nvidia-l4t-core/tegra-32
+case "$1" in
+link)
+	[ ! -L $T ] || exit 0
+	if [ -d $T ]; then
+		# still used by packages that are not upgraded yet: nvidia-bsp-36-5 calls this again at the end
+		! dpkg-query -S "$T/*" > /dev/null 2>&1 || exit 0
+		mkdir -p ${OLD%/*}; rm -rf $OLD; mv $T $OLD
+	fi
+	ln -s nvidia $T; ldconfig;;
+unlink)
+	[ -L $T ] || exit 0
+	rm $T
+	if [ -d $OLD ]; then mv $OLD $T; else mkdir $T; fi
+	[ -e $T/ld.so.conf ] || echo $T > $T/ld.so.conf;;
+esac

@@ -1,0 +1,3 @@
+#!/bin/bash
+# NVIDIA's version refuses every chip but Orin and checks its boot partitions. Neither applies to the Tegra X1.
+exit 0

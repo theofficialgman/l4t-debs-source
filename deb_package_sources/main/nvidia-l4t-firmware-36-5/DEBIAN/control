@@ -1,0 +1,11 @@
+Package: nvidia-l4t-firmware
+Version: 36.5.2-20260716114719+switch1
+Architecture: arm64
+Provides: nvidia-l4t-firmware (= 36.5.2-20260716114719)
+Maintainer: NVIDIA Corporation
+Pre-Depends: nvidia-l4t-core (>> 36.5-0), nvidia-l4t-core (<< 36.6-0)
+Depends: libc6, libgcc-s1, libstdc++6
+Section: kernel
+Priority: standard
+Homepage: http://developer.nvidia.com/jetson
+Description: NVIDIA Firmware Package
