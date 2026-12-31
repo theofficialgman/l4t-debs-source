@@ -1,6 +1,12 @@
 #!/bin/sh
-# driver-patches apply|restore|check: files that match neither checksum are left alone
-L=/usr/lib/aarch64-linux-gnu/nvidia; S=/usr/share/switch-r36-driver-patches
+# SPDX-License-Identifier: GPL-2.0-or-later
+#
+# Copyright (C) 2026 theofficialgman
+#
+# driver-patches apply|restore|check [DIR]: patch the 36.5.2 driver files in DIR, undo it, or show their state. Needs bspatch
+# Files that match neither checksum are left alone. The diffs are taken from diffs/ next to this script, or from the installed package.
+L=${2:-/usr/lib/aarch64-linux-gnu/nvidia}; S=$(dirname "$0")/diffs; [ -d "$S" ] || S=/usr/share/switch-r36-driver-patches
+case "$1" in apply|restore|check) ;; *) echo "usage: $0 apply|restore|check [DIR]"; exit 2;; esac
 sum() { sha256sum < "$1" | cut -d' ' -f1; }
 rc=0; new=
 while read -r f orig patched; do
