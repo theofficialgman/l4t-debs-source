@@ -1,0 +1,113 @@
+#!/bin/bash
+# nvidia-bsp-switch [-y] [-s] 32-3|32-7|36-5: change from the installed L4T release (nvidia-bsp-*) to another one, newer or older.
+# Nothing is changed before all packages are downloaded. The repository of the wanted release is enabled, those of the others disabled.
+main() {
+	. /etc/os-release
+	base=https://theofficialgman.github.io/l4t-debs/ key=/etc/apt/keyrings/theofficialgman-L4T.asc dir=/etc/apt/sources.list.d
+	pin=/etc/apt/preferences.d/00-nvidia-bsp-switch link=/usr/lib/nvidia-l4t-core/tegra-link
+	flag=/opt/nvidia/l4t-packages/.nv-l4t-disable-boot-fw-update-in-preinstall fstab=/etc/fstab.nvidia-bsp-switch
+	releases="32-3 32-7"; [ "$VERSION_CODENAME" != noble ] || releases="$releases 36-5"
+	yes='' sim='' new='' cur='' added='' unlinked=''
+	for r in 32-3 32-7 36-5; do [ "$(state nvidia-bsp-$r)" != "ok installed" ] || cur=$r; done
+
+	for a; do
+		case "$a" in
+		-y|--yes) yes=1;;
+		-s|--simulate) sim=1;;
+		-*) usage;;
+		*) [ -z "$new" ] && [[ " $releases " == *" $a "* ]] || usage; new=$a;;
+		esac
+	done
+	[ -n "$new" ] || usage
+	case "$new" in
+	32-3) v=32.3.1 fp=switch-flatpak;;
+	32-7) v=32.7.4 fp=switch-flatpak-32-7;;
+	36-5) v=36.5.2 fp=switch-flatpak-36-5;;
+	esac
+	[ "$new" != "$cur" ] || { echo "L4T $v is already installed."; exit 0; }
+	[ "$(id -u)" = 0 ] || die "Run this with sudo."
+	upgrade "$@"
+
+	trap cleanup EXIT; trap 'exit 130' INT TERM HUP
+	# apt never downgrades by itself and 00-switch-bsp-restrictions blocks the newer releases. The first matching file counts, so the name matters.
+	printf 'Package: nvidia-l4t-*\nPin: version %s-*\nPin-Priority: 1001\n' "$v" > $pin
+	if [ "$new" != 32-3 ] && ! enabled "$new" > /dev/null; then
+		added=$dir/theofficialgman-L4T-$new.list
+		echo "deb [signed-by=$key] $base l4t $VERSION_CODENAME-$new" > "$added"
+	fi
+	[ -z "$added" ] || apt-get update || die "apt could not update its package lists, see above. Nothing was changed."
+	apt-cache show "nvidia-bsp-$new" > /dev/null 2>&1 || die "nvidia-bsp-$new is not available from the repository. Nothing was changed."
+
+	apt_args=(install --allow-downgrades -o Dpkg::Options::=--force-confdef "nvidia-bsp-$new" "$fp")
+	plan=$(LC_ALL=C apt-get -s "${apt_args[@]}" 2>&1) || { echo "$plan" >&2; die "apt found no way to do this, see above. Nothing was changed."; }
+	echo; echo "$plan" | grep -vE "^(Inst|Conf|Remv|Reading|Building|NOTE:|      )"
+	echo; echo "L4T ${cur:-unknown} -> $new ($v)"
+	[ -z "$sim" ] || { echo "Only simulated, nothing was changed."; exit 0; }
+	if [ -z "$yes" ]; then
+		read -r -p "Continue? [y/N] " a || true
+		[[ "$a" == [yY]* ]] || die "Nothing was changed."
+	fi
+	apt-get -y --download-only "${apt_args[@]}" || die "The download failed. Nothing was changed."
+
+	# From here on the system is changed.
+	# 32.3.1 needs nvidia-l4t-ccp-t210ref, which refuses to be installed unless this flag exists.
+	# The flag also makes nvidia-l4t-init overwrite /etc/fstab: keep a copy.
+	if [ "$new" = 32-3 ] && [ "$(state nvidia-l4t-ccp-t210ref)" != "ok installed" ]; then
+		[ -e $fstab ] || { cp -a /etc/fstab $fstab.tmp && mv $fstab.tmp $fstab; } || die "Could not copy /etc/fstab. Nothing was changed."
+		mkdir -p ${flag%/*}; touch $flag
+	fi
+	# 36.5.2 has a link where 32.x has a folder. apt may unpack 32.x packages before it replaces nvidia-l4t-core, so do this first.
+	if [ "$new" != 36-5 ] && [ -x $link ]; then unlinked=1; $link unlink; fi
+	if ! apt-get -y "${apt_args[@]}"; then
+		die "Not finished, see above. Solve the problem with apt before you reboot."
+	fi
+	unlinked=
+	# switch-bsp removes these when it is installed; the 32.x nvidia-l4t-init brings them back
+	for u in nvgetty nvs-service nvzramconfig; do rm -f /etc/systemd/system/multi-user.target.wants/$u.service; done
+	# otherwise apt would offer a newer release again
+	added=
+	for r in 32-7 36-5; do
+		[ $r != "$new" ] || continue
+		enabled $r | while read -r f; do
+			if [ "$f" = "$dir/theofficialgman-L4T-$r.list" ]; then rm -f "$f"; else sed -i -E "/$(line $r)/s/^/# /" "$f"; fi
+		done
+	done
+	rm -f $dir/theofficialgman-L4T-{32-7,36-5}.list.disabled # left by the older switch-bsp-rollback
+	touch /run/reboot-required
+	echo; echo "L4T $v is installed. Reboot now."
+}
+
+usage() {
+	echo "Installed L4T release: ${cur:-unknown}"
+	echo "usage: nvidia-bsp-switch [-y] [-s] ${releases// /|}"
+	echo "  -y, --yes       do not ask"
+	echo "  -s, --simulate  only show what would be done"
+	exit 2
+} >&2
+die() { echo "$*" >&2; exit 1; }
+state() { dpkg-query -W -f '${Status}' "$1" 2> /dev/null | cut -d' ' -f2,3; }
+# the change is only made on an up-to-date system: install pending upgrades first, if the user agrees
+upgrade() {
+	apt-get update || die "apt could not update its package lists, see above. Nothing was changed."
+	plan=$(LC_ALL=C apt-get -s dist-upgrade 2>&1) || { echo "$plan" >&2; die "apt reports a problem, see above. Solve it first."; }
+	grep -q "^Inst" <<< "$plan" || return 0
+	if [ -n "$sim" ]; then
+		echo; echo "$(grep -c "^Inst" <<< "$plan") pending upgrades would be installed first (apt dist-upgrade)."; return 0
+	fi
+	[ -z "$NVIDIA_BSP_SWITCH_UPGRADED" ] || die "There are still pending upgrades. Install them with: sudo apt dist-upgrade"
+	echo; echo "Pending upgrades have to be installed before the L4T release can be changed."
+	apt-get ${yes:+-y} dist-upgrade || die "The upgrades were not installed. The L4T release was not changed."
+	# start again: this script may have been upgraded too
+	NVIDIA_BSP_SWITCH_UPGRADED=1 exec "$0" "$@"
+}
+line() { echo "^[[:space:]]*deb[[:space:]].*l4t-debs\/?[[:space:]]+l4t[[:space:]]+$VERSION_CODENAME-$1([[:space:]]|$)"; }
+enabled() { grep -lE "$(line "$1")" /etc/apt/sources.list $dir/*.list 2> /dev/null; }
+cleanup() {
+	rm -f $pin
+	rm -f $flag; rmdir ${flag%/*} 2> /dev/null
+	if [ -e $fstab ]; then cmp -s $fstab /etc/fstab && rm $fstab || mv $fstab /etc/fstab; fi
+	[ -z "$added" ] || rm -f "$added"
+	# does nothing if 32.x packages already use the folder
+	[ -z "$unlinked" ] || [ ! -x $link ] || $link link
+}
+main "$@"; exit

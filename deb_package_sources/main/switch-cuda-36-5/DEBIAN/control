@@ -1,5 +1,5 @@
 Package: switch-cuda-36-5
-Version: 1.0-0
+Version: 1.0-1
 Architecture: all
 Maintainer: theofficialgman <dofficialgman@gmail.com>
 Pre-Depends: xdelta3
